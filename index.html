@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HostelVibe - Premium Stays</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Hostel<span>Vibe</span></div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-item active-link" id="nav-home">Home</a></li>
+            <li><a href="#rooms" class="nav-item" id="nav-rooms">Rooms</a></li>
+            <li><a href="#amenities" class="nav-item" id="nav-amenities">Amenities</a></li>
+            <li><a href="#contact" class="nav-item" id="nav-contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero-section section-target">
+        <div class="hero-content">
+            <h1>Your Home Away <br>From Home</h1>
+            <p>Chill vibes, budget stays, and lifelong memories.</p>
+            <button class="btn-primary" onclick="scrollToRooms()">Explore Rooms</button>
+        </div>
+    </header>
+
+    <section id="rooms" class="rooms-section section-target">
+        <h2 class="section-title">Our Sharing Rooms</h2>
+        
+        <div class="rooms-container">
+            <div class="room-card reveal">
+                <div class="room-img-container">
+                    <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=600&q=80" alt="2-Bed Room" class="room-img">
+                </div>
+                <div class="room-info">
+                    <span class="room-type">2-Bed</span>
+                    <h3>Premium Double Sharing</h3>
+                    <p>AC, Attached Bathroom, High-speed Wi-Fi.</p>
+                    <div class="price-tag"><span>₹8,000</span>/month</div>
+                    <div class="card-footer">
+                        <button class="book-btn">Check Availability</button>
+                        <button class="whatsapp-btn" onclick="bookViaWhatsApp('Premium Double Sharing', '2-Bed', '₹8,000')">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="room-card reveal">
+                <div class="room-img-container">
+                    <img src="https://images.unsplash.com/photo-1629140727571-9b5c6f6267b4?auto=format&fit=crop&w=600&q=80" alt="4-Bed Room" class="room-img">
+                </div>
+                <div class="room-info">
+                    <span class="room-type">4-Bed</span>
+                    <h3>Standard Quad Sharing</h3>
+                    <p>Cool roommates, individual lockers, balcony view.</p>
+                    <div class="price-tag"><span>₹5,500</span>/month</div>
+                    <div class="card-footer">
+                        <button class="book-btn">Check Availability</button>
+                        <button class="whatsapp-btn" onclick="bookViaWhatsApp('Standard Quad Sharing', '4-Bed', '₹5,500')">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="room-card reveal">
+                <div class="room-img-container">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80" alt="6-Bed Room" class="room-img">
+                </div>
+                <div class="room-info">
+                    <span class="room-type">6-Bed</span>
+                    <h3>Classic Mix Dorm</h3>
+                    <p>Bunk bed feels, backpacker vibe, economical.</p>
+                    <div class="price-tag"><span>₹4,000</span>/month</div>
+                    <div class="card-footer">
+                        <button class="book-btn">Check Availability</button>
+                        <button class="whatsapp-btn" onclick="bookViaWhatsApp('Classic Mix Dorm', '6-Bed', '₹4,000')">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="amenities" class="rooms-section section-target" style="background: #ffffff;">
+        <h2 class="section-title">Hostel Amenities</h2>
+        <div class="amenities-grid">
+            <div class="amenity-card reveal">
+                <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=400&q=80" alt="Wi-Fi">
+                <h4>High-Speed Wi-Fi</h4>
+            </div>
+            <div class="amenity-card reveal">
+                <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=400&q=80" alt="Housekeeping">
+                <h4>Regular Housekeeping</h4>
+            </div>
+            <div class="amenity-card reveal">
+                <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=400&q=80" alt="Cafeteria">
+                <h4>Delicious Mess/Cafeteria</h4>
+            </div>
+            <div class="amenity-card reveal">
+                <img src="https://images.unsplash.com/photo-1604335399105-a0c5e5fd8b2c?auto=format&fit=crop&w=400&q=80" alt="Laundry">
+                <h4>Laundry Service</h4>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="rooms-section section-target">
+        <h2 class="section-title">Contact Us & Location</h2>
+        <div class="contact-container">
+            <div class="contact-info reveal">
+                <h3>Get In Touch</h3>
+                <p>📍 123, Vibe Street, Near Tech Hub, Delhi/NCR</p>
+                <p>📞 +91 98765 43210</p>
+                <p>✉️ support@hostelvibe.com</p>
+                <p style="margin-top: 15px; color: #64748b;">Feel free to drop by or contact us directly on WhatsApp for instant booking confirmations!</p>
+            </div>
+            
+            <div class="map-container reveal">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m2!1s0x390cfd5b347eb62d%3A0xd55f48f87a6c0d!2sDelhi!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p>© 2026 HostelVibe Stays. Built for Premium Experiences.</p>
+    </footer>
+
+    <div class="demo-badge">📸 Sourced from Live Images for Demo!</div>
+
+    <div id="booking-toast" class="toast">Checking real-time availability... 🚀</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
